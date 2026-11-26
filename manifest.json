@@ -91,6 +91,45 @@
     ]
   },
   {
+    "id": "book-of-slaughter-v01",
+    "title": "Book of Slaughter Vol. 1",
+    "detail": "Volume 1",
+    "kind": "collection",
+    "isbn": "9798892150354",
+    "source": "https://www.penguinrandomhouse.com/books/806047/books-of-slaughter-vol-1-by-james-tynion-iv/paperback/",
+    "filename": "book-of-slaughter-v01.jpg",
+    "download_candidates": [
+      "https://images1.penguinrandomhouse.com/cover/9798892150354",
+      "https://images2.penguinrandomhouse.com/cover/9798892150354"
+    ]
+  },
+  {
+    "id": "book-of-slaughter-v02",
+    "title": "Book of Slaughter Vol. 2",
+    "detail": "Volume 2",
+    "kind": "collection",
+    "isbn": "9798892150347",
+    "source": "https://www.penguinrandomhouse.com/books/806046/books-of-slaughter-vol-2-by-james-tynion-iv/paperback/",
+    "filename": "book-of-slaughter-v02.jpg",
+    "download_candidates": [
+      "https://images1.penguinrandomhouse.com/cover/9798892150347",
+      "https://images2.penguinrandomhouse.com/cover/9798892150347"
+    ]
+  },
+  {
+    "id": "book-of-slaughter-v03",
+    "title": "Book of Slaughter Vol. 3",
+    "detail": "Volume 3",
+    "kind": "collection",
+    "isbn": "9798892150446",
+    "source": "https://www.penguinrandomhouse.com/books/806049/books-of-slaughter-vol-3-by-james-tynion-iv/paperback/",
+    "filename": "book-of-slaughter-v03.jpg",
+    "download_candidates": [
+      "https://images1.penguinrandomhouse.com/cover/9798892150446",
+      "https://images2.penguinrandomhouse.com/cover/9798892150446"
+    ]
+  },
+  {
     "id": "siktc-v08",
     "title": "Something Is Killing the Children Vol. 8",
     "detail": "#36–40",
@@ -195,17 +234,6 @@
     ]
   },
   {
-    "id": "siktc-issue-00",
-    "title": "Something Is Killing the Children #0",
-    "detail": "Special issue",
-    "kind": "issue",
-    "isbn": null,
-    "source": "https://www.boom-studios.com/archives/something-is-killing-the-children-0-first-look/",
-    "image_url": null,
-    "filename": "siktc-issue-00.jpg",
-    "download_candidates": []
-  },
-  {
     "id": "fall-issue-01",
     "title": "Fall of the House of Slaughter #1",
     "detail": "Main cover · Sam Wolfe Connelly",
@@ -247,5 +275,70 @@
     "source": "https://comic.collector.life/issue/0478fad9-0e93-4a23-b5d3-bdf59ba00ba1/fall-of-the-house-of-slaughter-2026-4",
     "filename": "fall-issue-04.jpg",
     "download_candidates": []
+  },
+  {
+    "id": "siktc-issue-46",
+    "title": "Something Is Killing the Children #46",
+    "detail": "Issue #46 · Main cover",
+    "kind": "issue",
+    "isbn": "84428400737546011",
+    "source": "https://prhcomics.com/book/?isbn=84428400737546011",
+    "filename": "siktc-issue-46.jpg",
+    "download_candidates": [
+      "https://images2.penguinrandomhouse.com/cover/84428400737546011",
+      "https://images.penguinrandomhouse.com/cover/84428400737546011"
+    ]
+  },
+  {
+    "id": "siktc-issue-47",
+    "title": "Something Is Killing the Children #47",
+    "detail": "Issue #47 · Main cover",
+    "kind": "issue",
+    "isbn": "84428400737547011",
+    "source": "https://prhcomics.com/book/?isbn=84428400737547011",
+    "filename": "siktc-issue-47.jpg",
+    "download_candidates": [
+      "https://images2.penguinrandomhouse.com/cover/84428400737547011",
+      "https://images.penguinrandomhouse.com/cover/84428400737547011"
+    ]
+  },
+  {
+    "id": "siktc-issue-48",
+    "title": "Something Is Killing the Children #48",
+    "detail": "Issue #48 · Main cover",
+    "kind": "issue",
+    "isbn": "84428400737548011",
+    "source": "https://prhcomics.com/book/?isbn=84428400737548011",
+    "filename": "siktc-issue-48.jpg",
+    "download_candidates": [
+      "https://images2.penguinrandomhouse.com/cover/84428400737548011",
+      "https://images.penguinrandomhouse.com/cover/84428400737548011"
+    ]
+  },
+  {
+    "id": "siktc-issue-49",
+    "title": "Something Is Killing the Children #49",
+    "detail": "Issue #49 · Main cover",
+    "kind": "issue",
+    "isbn": "84428400737549011",
+    "source": "https://prhcomics.com/book/?isbn=84428400737549011",
+    "filename": "siktc-issue-49.jpg",
+    "download_candidates": [
+      "https://images2.penguinrandomhouse.com/cover/84428400737549011",
+      "https://images.penguinrandomhouse.com/cover/84428400737549011"
+    ]
+  },
+  {
+    "id": "siktc-issue-50",
+    "title": "Something Is Killing the Children #50",
+    "detail": "Issue #50 · Main cover",
+    "kind": "issue",
+    "isbn": "84428400737550011",
+    "source": "https://prhcomics.com/book/?isbn=84428400737550011",
+    "filename": "siktc-issue-50.jpg",
+    "download_candidates": [
+      "https://images2.penguinrandomhouse.com/cover/84428400737550011",
+      "https://images.penguinrandomhouse.com/cover/84428400737550011"
+    ]
   }
 ]
